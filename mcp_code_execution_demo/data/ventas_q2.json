@@ -1,0 +1,9 @@
+[
+  {"producto": "Laptop Pro", "categoria": "Electrónica", "ventas": 52000, "unidades": 175},
+  {"producto": "Mouse Inalámbrico", "categoria": "Accesorios", "ventas": 3800, "unidades": 950},
+  {"producto": "Monitor 4K", "categoria": "Electrónica", "ventas": 31000, "unidades": 220},
+  {"producto": "Teclado Mecánico", "categoria": "Accesorios", "ventas": 14500, "unidades": 480},
+  {"producto": "Tablet 10 pulgadas", "categoria": "Electrónica", "ventas": 18000, "unidades": 300},
+  {"producto": "Disco SSD 1TB", "categoria": "Almacenamiento", "ventas": 25000, "unidades": 550},
+  {"producto": "Switch 24 puertos", "categoria": "Redes", "ventas": 15000, "unidades": 120}
+]

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-code-execution-demo"
+version = "0.1.0"
+description = "Demo de code execution with MCP usando Agno y DeepSeek"
+authors = [{name = "Demo Author"}]
+dependencies = [
+    "agno>=2.2.10",
+    "anthropic>=0.40.0",
+    "openai>=1.50.0",
+    "python-dotenv>=1.0.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "mcp>=1.1.2",
+    "ruff",
+]
+requires-python = ">=3.10"
+license = "MIT"
+
+[tool.setuptools.packages.find]
+exclude = ["mcp_server*"]

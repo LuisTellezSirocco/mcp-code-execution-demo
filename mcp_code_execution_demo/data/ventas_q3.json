@@ -1,0 +1,9 @@
+[
+  {"producto": "Laptop Pro", "categoria": "Electrónica", "ventas": 48000, "unidades": 160},
+  {"producto": "Mouse Inalámbrico", "categoria": "Accesorios", "ventas": 4100, "unidades": 1020},
+  {"producto": "Monitor 4K", "categoria": "Electrónica", "ventas": 29500, "unidades": 210},
+  {"producto": "Teclado Mecánico", "categoria": "Accesorios", "ventas": 13200, "unidades": 440},
+  {"producto": "Impresora Láser", "categoria": "Oficina", "ventas": 16500, "unidades": 180},
+  {"producto": "Disco SSD 1TB", "categoria": "Almacenamiento", "ventas": 23500, "unidades": 520},
+  {"producto": "Firewall Corporativo", "categoria": "Seguridad", "ventas": 42000, "unidades": 80}
+]
